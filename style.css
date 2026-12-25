@@ -9,13 +9,14 @@
 
 body, html {
 	background: #000000;
-	font-family: 'Galmuri11', monospace;
+	font-family: 'Galmuri9', monospace;
 	font-size: 17px;
   color: white;
   text-align: center;
 }
 
 h1 {
+  font-family: 'Galmuri11', monospace;
   font-size: 70px;
 }
 
