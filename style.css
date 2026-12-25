@@ -54,7 +54,7 @@ p {
     background: linear-gradient(
         to bottom,
         transparent 50%,
-        rgba(0, 0, 0, 0.4) 51%
+        rgba(0, 0, 0, 0.25) 50%
     );
     background-size: 100% 4px;
     animation: scanlines 1s steps(60) infinite;
@@ -76,3 +76,28 @@ div .jpg {
     height: 100vh;
     border: none;
 }
+
+    .character-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 100px;
+    }
+    .thumb {
+      position: relative;
+      display: inline-block;
+      transition: transform 0.2s ease-out;
+    }
+
+    .thumb:hover::before {
+      opacity: 0.35;
+    }
+
+    .thumb:hover {
+      transform: scale(1.06);
+    }
+
+    .thumb img {
+      display: block;
+      image-rendering: pixelated;
+    }
