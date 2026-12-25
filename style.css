@@ -57,7 +57,7 @@ p {
         rgba(0, 0, 0, 0.4) 50%
     );
     background-size: 100% 4px;
-    animation: scanlines 6s steps(60) infinite;
+    animation: scanlines 3s steps(6) infinite;
 }
 
 /* ANIMATE UNIQUE SCANLINE */
