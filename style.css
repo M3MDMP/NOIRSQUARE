@@ -104,7 +104,7 @@ div .jpg {
 .thumb {
       position: relative;
       display: inline-block;
-      transition: transform 0.2s ease-out;
+      transition: transform 0.25s steps(3, end);
       filter: grayscale(100%)
     }
 
@@ -115,7 +115,7 @@ div .jpg {
       background-color: #cccccc;
       opacity: 0;
       filter: blur(10px);
-      transition: opacity 0.4 ease-out;
+      transition: transform 0.3s steps(3, end);
       z-index: -1;
       border-radius: 50%;
     }
@@ -195,7 +195,7 @@ a {
   text-align: left;
   line-height: 1.6;
   transform: translateY(10px);
-  transition: transform 0.2s ease;
+  transition: transform 0.3s steps(3, end);
 }
 
 .toggle-checkbox {
