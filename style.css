@@ -91,7 +91,7 @@ div .jpg {
       justify-content: center;
       flex-wrap: wrap;
       margin: 80px;
-      gap: 20px;
+      gap: 40px;
     }
     .thumb {
       position: relative;
