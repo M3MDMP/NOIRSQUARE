@@ -17,7 +17,7 @@ body, html {
 
 h1 {
   font-family: 'Galmuri11', monospace;
-  font-size: 75px;
+  font-size: 80px;
 }
 
 p {
@@ -91,6 +91,7 @@ div .jpg {
       justify-content: center;
       flex-wrap: wrap;
       margin: 80px;
+      gap: 20px;
     }
     .thumb {
       position: relative;
