@@ -101,11 +101,11 @@ div .jpg {
     }
 
     .thumb:hover::before {
-      filter: grayscale(0%);
       opacity: 0.35;
     }
 
     .thumb:hover {
+      filter: grayscale(0%);
       transform: scale(1.06);
     }
 
