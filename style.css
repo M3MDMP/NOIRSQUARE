@@ -102,3 +102,23 @@ div .jpg {
       display: block;
       image-rendering: pixelated;
     }
+
+    .about-link a:hover {
+      color: #ff4444;
+     text-shadow:
+      0 0 4px rgba(255, 0, 0, 0.6),
+      0 0 8px rgba(255, 0, 0, 0.4);
+    }
+
+    .about-link {
+      margin-top: 100px;
+    }
+
+    a:hover {
+      color: #ffffff;
+     text-decoration: none;
+   }
+    a {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
