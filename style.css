@@ -97,9 +97,11 @@ div .jpg {
       position: relative;
       display: inline-block;
       transition: transform 0.2s ease-out;
+      filter: grayscale(100%)
     }
 
     .thumb:hover::before {
+      filter: grayscale(0%);
       opacity: 0.35;
     }
 
