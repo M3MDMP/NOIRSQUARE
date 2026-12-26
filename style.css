@@ -100,6 +100,18 @@ div .jpg {
       filter: grayscale(100%)
     }
 
+    .thumb::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background-color: #cccccc;
+      opacity: 0;
+      filter: blur(10px);
+      transition: opacity 0.4 ease-out;
+      z-index: -1;
+      border-radius: 50%;
+    }
+
     .thumb:hover::before {
       opacity: 0.35;
     }
