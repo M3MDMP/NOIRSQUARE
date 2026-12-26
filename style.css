@@ -92,13 +92,15 @@ div .jpg {
     border: none;
 }
 
-    .character-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin: 70px;
-      gap: 40px;
-    }
+.character-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 700px;
+  margin: 70px auto;
+  gap: 40px;
+}
+
     .thumb {
       position: relative;
       display: inline-block;
@@ -156,3 +158,74 @@ div .jpg {
       color: #969696;
       text-decoration: none;
     }
+
+.fullscreen-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.4s ease;
+  z-index: 1000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+.fullscreen-overlay .overlay-inner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  max-width: 960px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.fullscreen-overlay .text-content {
+  max-width: 600px;
+  text-align: left;
+  line-height: 1.6;
+  transform: translateY(10px);
+  transition: transform 0.2s ease;
+}
+
+.toggle-checkbox {
+  display: none;
+}
+
+.text-content {
+  max-width: 500px;
+  text-align: left;
+  line-height: 1.6;
+  transform: translateY(10px);
+  transition: transform 0.2s ease;
+}
+
+.text-content h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+.text-content p {
+  font-size: 18px;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+}
+
+.toggle-checkbox:checked ~ .fullscreen-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.toggle-checkbox:checked ~ .fullscreen-overlay .text-content {
+  transform: translateY(0);
+}
