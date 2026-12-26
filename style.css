@@ -15,6 +15,12 @@ body, html {
   text-align: center;
 }
 
+::selection {
+  background-color: #cccccc; 
+  color: #141414;  
+  text-shadow: none; 
+}
+
 h1 {
   font-family: 'Galmuri11', monospace;
   font-size: 80px;
@@ -23,8 +29,8 @@ h1 {
 p {
     margin: 0 auto; 
     letter-spacing: 1.3px;
-    line-height: 27px;
-    margin-top: 10px;
+    line-height: 28px;
+    margin-bottom: 10px;
 }
 
 .sub {
@@ -90,7 +96,7 @@ div .jpg {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      margin: 80px;
+      margin: 70px;
       gap: 40px;
     }
     .thumb {
@@ -135,6 +141,10 @@ div .jpg {
 
     .about-link {
       margin-top: 150px;
+    }
+
+    .caption {
+      margin-bottom: 150px;
     }
 
     a:hover {
