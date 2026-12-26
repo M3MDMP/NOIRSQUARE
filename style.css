@@ -17,7 +17,7 @@ body, html {
 
 h1 {
   font-family: 'Galmuri11', monospace;
-  font-size: 70px;
+  font-size: 80px;
 }
 
 p {
@@ -26,6 +26,14 @@ p {
     line-height: 27px;
     margin-top: 10px;
 }
+
+.sub {
+    margin: 0 auto; 
+    letter-spacing: 1.3px;
+    line-height: 27px;
+    margin-top: 50px;
+}
+
 
 .scanlines {
     overflow: hidden;
@@ -104,7 +112,7 @@ div .jpg {
     }
 
     .about-link a:hover {
-      color: #ff4444;
+      color: #d41e11;
      text-shadow:
       0 0 4px rgba(255, 0, 0, 0.6),
       0 0 8px rgba(255, 0, 0, 0.4);
@@ -115,10 +123,11 @@ div .jpg {
     }
 
     a:hover {
-      color: #ffffff;
+     color: #d41e11;
      text-decoration: none;
    }
+
     a {
-      color: #FFFFFF;
+      color: #969696;
       text-decoration: none;
     }
